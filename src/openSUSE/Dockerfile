@@ -127,6 +127,7 @@ RUN \
             gnu_parallel \
             go \
             go-doc \
+            golangci-lint \
             gron \
             gzip \
             helm \
