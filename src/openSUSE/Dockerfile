@@ -85,6 +85,7 @@ RUN \
             apache-ivy \
             aria2 \
             arkade \
+            ast-grep \
             astyle \
             b3sum \
             bash-completion \
