@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 opensuse/tumbleweed:20260724@sha256:4e0d51f4d0b60bd1cadd008b802f904e0182f5346801c63fc6c209cd4e90410d
+FROM --platform=linux/amd64 opensuse/tumbleweed
 
 LABEL org.opencontainers.image.authors="Ankit Pati <contact@ankitpati.in>"
 LABEL org.opencontainers.image.description="Ultimate command-line development environment for cloud, infrastructure, backend, and frontend applications."
