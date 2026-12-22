@@ -13,8 +13,8 @@ SHELL ["bash", "--login", "-o", "errexit", "-o", "nounset", "-o", "pipefail", "-
 
 RUN \
     set -o errexit -o nounset -o pipefail; \
-    cp /usr/etc/zypp/zypp.conf.d/excludedocs.conf /etc/zypp/zypp.conf.d/excludedocs.conf; \
-    sed 's/^rpm\.install\.excludedocs = yes$/rpm.install.excludedocs = no/g' --in-place /etc/zypp/zypp.conf.d/excludedocs.conf; \
+    cp /usr/etc/zypp/zypp.conf.d/50-excludedocs.conf /etc/zypp/zypp.conf.d/50-excludedocs.conf; \
+    sed 's/^rpm\.install\.excludedocs = yes$/rpm.install.excludedocs = no/g' --in-place /etc/zypp/zypp.conf.d/50-excludedocs.conf; \
     sed --in-place --regexp-extended 's,\bhttp://,https://,g' /etc/zypp/repos.d/*; \
     zypper modifyrepo --enable repo-debug; \
     zypper addrepo --refresh --priority=90 'https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Tumbleweed/' packman; \
